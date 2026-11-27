@@ -34,6 +34,6 @@ export const getBackgroundByCity = (cityName) => {
             return bgImage(img5)
 
         default:
-            return 'linear-gradient(135deg, #98b8ff 0%, #60a5fa 100%)'
+            return bgImage(img1)
     }
 }
