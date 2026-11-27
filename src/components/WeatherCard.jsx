@@ -21,7 +21,7 @@ const WeatherCard = ({ weather }) => {
             </div>
             <p className="temp">{Math.round(temp)}</p>
             <p className="desc">{description}</p>
-            <p className="outfit">오늘 옷차림 
+            <p className="outfit">오늘의 추천 옷차림: 
                 {getOutfit(Math.round(temp))}
 
             </p>
